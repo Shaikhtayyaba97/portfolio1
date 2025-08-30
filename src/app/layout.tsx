@@ -5,7 +5,7 @@ import { Toaster } from '@/components/ui/toaster';
 import { FloatingActionButton } from '@/components/floating-action-button';
 
 export const metadata: Metadata = {
-  title: 'Edufolio | Alex Doe',
+  title: 'KnowledgeNest | Alex Doe',
   description: 'Personal portfolio of Alex Doe, an educator with a passion for inspiring students.',
 };
 

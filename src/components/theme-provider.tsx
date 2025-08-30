@@ -17,7 +17,7 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
   const [theme, setTheme] = React.useState<"light" | "dark">("light")
 
   React.useEffect(() => {
-    const storedTheme = localStorage.getItem("edufolio-theme") as "light" | "dark" | null
+    const storedTheme = localStorage.getItem("knowledgenest-theme") as "light" | "dark" | null
     const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches
     if (storedTheme) {
       setTheme(storedTheme)
@@ -29,10 +29,10 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
   React.useEffect(() => {
     if (theme === "dark") {
       document.documentElement.classList.add("dark")
-      localStorage.setItem("edufolio-theme", "dark")
+      localStorage.setItem("knowledgenest-theme", "dark")
     } else {
       document.documentElement.classList.remove("dark")
-      localStorage.setItem("edufolio-theme", "light")
+      localStorage.setItem("knowledgenest-theme", "light")
     }
   }, [theme])
 

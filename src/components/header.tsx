@@ -36,7 +36,7 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2">
           <BookOpenText className="h-6 w-6 text-primary" />
-          <span className="font-headline text-xl font-bold">Edufolio</span>
+          <span className="font-headline text-xl font-bold">KnowledgeNest</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
           {navItems.map((item) => (
@@ -62,7 +62,7 @@ export function Header() {
                 <div className="flex flex-col gap-6 p-6">
                   <Link href="/" className="flex items-center gap-2 mb-4">
                     <BookOpenText className="h-6 w-6 text-primary" />
-                    <span className="font-headline text-xl font-bold">Edufolio</span>
+                    <span className="font-headline text-xl font-bold">KnowledgeNest</span>
                   </Link>
                   {navItems.map((item) => (
                     <SheetClose asChild key={item.label}>

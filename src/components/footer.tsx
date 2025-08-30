@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-2">
             <BookOpenText className="h-6 w-6 text-primary" />
-            <span className="font-headline text-xl font-bold">Edufolio</span>
+            <span className="font-headline text-xl font-bold">KnowledgeNest</span>
           </div>
           <p className="text-sm text-muted-foreground">
             © {new Date().getFullYear()} Alex Doe. All rights reserved.
