@@ -41,6 +41,7 @@ const cardVariants = {
 export function Highlights() {
   return (
     <motion.section 
+      id="highlights"
       className="py-12 md:py-24 bg-secondary"
       initial="hidden"
       whileInView="visible"
