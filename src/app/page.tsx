@@ -4,7 +4,7 @@ import { Highlights } from "@/components/sections/highlights";
 import { Journey } from "@/components/sections/journey";
 import { Skills } from "@/components/sections/skills";
 import { Portfolio } from "@/components/sections/portfolio";
-import { Blog } from "@/components/sections/blog";
+import { Testimonials } from "@/components/sections/testimonials";
 import { Contact } from "@/components/sections/contact";
 import { Footer } from "@/components/footer";
 
@@ -18,7 +18,7 @@ export default function Home() {
         <Journey />
         <Skills />
         <Portfolio />
-        <Blog />
+        <Testimonials />
         <Contact />
       </main>
       <Footer />

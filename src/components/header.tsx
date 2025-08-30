@@ -22,7 +22,7 @@ export function Header() {
     { label: "Experience", href: "#experience" },
     { label: "Skills", href: "#skills" },
     { label: "Portfolio", href: "#portfolio" },
-    { label: "Blog", href: "#blog" },
+    { label: "Testimonials", href: "#testimonials" },
     { label: "Contact", href: "#contact" },
   ];
 
