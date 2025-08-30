@@ -10,6 +10,7 @@ import { Textarea } from "@/components/ui/textarea"
 import { useToast } from "@/hooks/use-toast"
 import { CheckCircle, Loader2 } from "lucide-react"
 import { useState } from "react"
+import { motion } from "framer-motion"
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
@@ -65,7 +66,14 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="py-12 md:py-24">
+    <motion.section 
+      id="contact" 
+      className="py-12 md:py-24"
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.5 }}
+    >
       <div className="container px-4 md:px-6">
         <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-center mb-4">
           Get in Touch
@@ -75,11 +83,16 @@ export function Contact() {
         </p>
         <div className="max-w-xl mx-auto">
           {isSuccess ? (
-            <div className="flex flex-col items-center justify-center bg-secondary p-12 rounded-lg text-center">
+            <motion.div 
+              className="flex flex-col items-center justify-center bg-secondary p-12 rounded-lg text-center"
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5 }}
+            >
               <CheckCircle className="w-16 h-16 text-green-500 mb-4" />
               <h3 className="font-headline text-2xl font-semibold">Message Sent!</h3>
               <p className="text-muted-foreground mt-2">Thank you for reaching out. I'll be in touch shortly.</p>
-            </div>
+            </motion.div>
           ) : (
             <Form {...form}>
               <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
@@ -152,6 +165,6 @@ export function Contact() {
           )}
         </div>
       </div>
-    </section>
+    </motion.section>
   )
 }

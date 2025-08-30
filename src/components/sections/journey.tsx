@@ -1,3 +1,6 @@
+"use client"
+import { motion } from "framer-motion"
+
 const journeyData = [
   {
     date: "2018 - Present",
@@ -29,30 +32,55 @@ export function Journey() {
   return (
     <section id="experience" className="py-12 md:py-24">
       <div className="container px-4 md:px-6">
-        <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-center mb-12">
+        <motion.h2 
+          className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl text-center mb-12"
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+        >
           My Teaching Journey
-        </h2>
+        </motion.h2>
         <div className="relative max-w-3xl mx-auto">
           <div className="absolute left-1/2 -translate-x-1/2 w-0.5 h-full bg-border" aria-hidden="true"></div>
           {journeyData.map((item, index) => (
-            <div key={index} className="relative mb-12 last:mb-0">
+            <motion.div 
+              key={index} 
+              className="relative mb-12 last:mb-0"
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.2 }}
+            >
               <div className={`flex items-center w-full ${index % 2 === 1 ? 'flex-row-reverse justify-end' : 'justify-end'}`}>
                 <div className="w-1/2">
-                   <div className={`${index % 2 === 1 ? 'pr-8 text-right' : 'pl-8'}`}>
+                   <motion.div 
+                    className={`${index % 2 === 1 ? 'pr-8 text-right' : 'pl-8'}`}
+                    initial={{ opacity: 0, x: index % 2 === 1 ? 50 : -50 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5, delay: 0.2 + index * 0.2 }}
+                   >
                     <div className="p-6 bg-card rounded-lg shadow-md border">
                       <p className="text-sm text-muted-foreground mb-1">{item.date}</p>
                       <h3 className="font-headline text-xl font-semibold">{item.title}</h3>
                       <p className="text-md font-medium text-primary mb-2">{item.school}</p>
                       <p className="text-sm text-card-foreground/80">{item.description}</p>
                     </div>
-                  </div>
+                  </motion.div>
                 </div>
                 <div className="absolute left-1/2 -translate-x-1/2 flex items-center justify-center">
-                  <div className="w-4 h-4 rounded-full bg-primary border-4 border-card"></div>
+                  <motion.div 
+                    className="w-4 h-4 rounded-full bg-primary border-4 border-card"
+                    initial={{ scale: 0 }}
+                    whileInView={{ scale: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.3, delay: index * 0.2 }}
+                  ></motion.div>
                 </div>
                 <div className="w-1/2"></div>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>

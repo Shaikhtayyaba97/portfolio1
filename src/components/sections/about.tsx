@@ -1,6 +1,16 @@
+"use client"
+import { motion } from "framer-motion"
+
 export function About() {
   return (
-    <section id="about" className="py-12 md:py-24 bg-secondary">
+    <motion.section 
+      id="about" 
+      className="py-12 md:py-24 bg-secondary"
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.5 }}
+    >
       <div className="container px-4 md:px-6">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl mb-6">
@@ -11,6 +21,6 @@ export function About() {
           </p>
         </div>
       </div>
-    </section>
+    </motion.section>
   )
 }
