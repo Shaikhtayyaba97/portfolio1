@@ -31,7 +31,7 @@ export function Hero() {
             </div>
           </div>
           <Image
-            src="/teacher-portrait.jpg"
+            src="/teacher-portrait.png"
             alt="Teacher portrait"
             data-ai-hint="teacher portrait"
             width={600}
