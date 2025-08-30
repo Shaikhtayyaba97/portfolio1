@@ -3,10 +3,10 @@ import { Hero } from "@/components/sections/hero";
 import { Highlights } from "@/components/sections/highlights";
 import { Journey } from "@/components/sections/journey";
 import { Skills } from "@/components/sections/skills";
-import { Blog } from "@/components/sections/blog";
 import { Testimonials } from "@/components/sections/testimonials";
 import { Contact } from "@/components/sections/contact";
 import { Footer } from "@/components/footer";
+import { About } from "@/components/sections/about";
 
 export default function Home() {
   return (
@@ -15,9 +15,9 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <Highlights />
+        <About />
         <Journey />
         <Skills />
-        <Blog />
         <Testimonials />
         <Contact />
       </main>

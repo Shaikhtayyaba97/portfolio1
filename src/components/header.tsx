@@ -19,9 +19,9 @@ export function Header() {
   }, []);
 
   const navItems = [
+    { label: "About", href: "#about" },
     { label: "Experience", href: "#experience" },
     { label: "Skills", href: "#skills" },
-    { label: "Blog", href: "#blog" },
     { label: "Testimonials", href: "#testimonials" },
     { label: "Contact", href: "#contact" },
   ];
