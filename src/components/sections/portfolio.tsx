@@ -5,37 +5,37 @@ const portfolioItems = [
   {
     title: "Interactive Physics Simulation",
     description: "Developed a web-based simulation to help students visualize complex physics concepts.",
-    image: "https://picsum.photos/600/400?random=1",
+    image: "https://images.unsplash.com/photo-1576765608535-5f04d9e33917?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "science project",
   },
   {
     title: "Gamified Math Quizzes",
     description: "Created engaging, game-like quizzes that increased student participation and scores.",
-    image: "https://picsum.photos/600/400?random=2",
+    image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "students computer",
   },
   {
     title: "Student-Led Tech Projects",
     description: "Mentored students in creating their own technology projects, from websites to simple robots.",
-    image: "https://picsum.photos/600/400?random=3",
+    image: "https://images.unsplash.com/photo-1678846939938-3f86873528b9?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "robotics children",
   },
   {
     title: "AP Curriculum Overhaul",
     description: "Redesigned the AP Computer Science curriculum, leading to a 20% increase in exam pass rates.",
-    image: "https://picsum.photos/600/400?random=4",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "lesson plan",
   },
   {
     title: "Virtual Science Fair",
     description: "Organized and hosted the school's first fully-virtual science fair during remote learning.",
-    image: "https://picsum.photos/600/400?random=5",
+    image: "https://images.unsplash.com/photo-1554415707-6e8cf6b3fe23?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "online presentation",
   },
   {
     title: "Peer Tutoring Program",
     description: "Established a successful peer tutoring program that improved grades for over 100 students.",
-    image: "https://picsum.photos/600/400?random=6",
+    image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=600&h=400&auto=format&fit=crop",
     aiHint: "students collaborating",
   },
 ]
