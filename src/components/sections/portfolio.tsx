@@ -6,37 +6,37 @@ const portfolioItems = [
     title: "Interactive Physics Simulation",
     description: "Developed a web-based simulation to help students visualize complex physics concepts.",
     image: "https://picsum.photos/600/400?random=7",
-    aiHint: "physics blackboard",
+    aiHint: "teacher blackboard",
   },
   {
     title: "Gamified Math Quizzes",
     description: "Created engaging, game-like quizzes that increased student participation and scores.",
     image: "https://picsum.photos/600/400?random=8",
-    aiHint: "tablet screen",
+    aiHint: "teacher tablet",
   },
   {
     title: "Student-Led Tech Projects",
     description: "Mentored students in creating their own technology projects, from websites to simple robots.",
     image: "https://picsum.photos/600/400?random=9",
-    aiHint: "students coding",
+    aiHint: "teacher coding",
   },
   {
     title: "AP Curriculum Overhaul",
     description: "Redesigned the AP Computer Science curriculum, leading to a 20% increase in exam pass rates.",
     image: "https://picsum.photos/600/400?random=10",
-    aiHint: "teacher writing",
+    aiHint: "study room",
   },
   {
     title: "Virtual Science Fair",
     description: "Organized and hosted the school's first fully-virtual science fair during remote learning.",
     image: "https://picsum.photos/600/400?random=11",
-    aiHint: "online class",
+    aiHint: "teacher online",
   },
   {
     title: "Peer Tutoring Program",
     description: "Established a successful peer tutoring program that improved grades for over 100 students.",
     image: "https://picsum.photos/600/400?random=12",
-    aiHint: "students helping",
+    aiHint: "study group",
   },
 ]
 
