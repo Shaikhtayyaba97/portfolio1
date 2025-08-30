@@ -23,7 +23,7 @@ export function About() {
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <Image
-              src="https://picsum.photos/600/800"
+              src="https://picsum.photos/seed/teacher/600/800"
               alt="Alex Doe in a classroom setting"
               data-ai-hint="teacher classroom"
               width={600}
