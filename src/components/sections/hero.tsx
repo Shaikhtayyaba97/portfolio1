@@ -31,9 +31,9 @@ export function Hero() {
             </div>
           </div>
           <Image
-            src="https://images.unsplash.com/photo-1573166953836-06864DC70a21?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-            alt="Teacher helping a student"
-            data-ai-hint="teacher student"
+            src="/teacher-portrait.jpg"
+            alt="Teacher portrait"
+            data-ai-hint="teacher portrait"
             width={600}
             height={600}
             className="mx-auto aspect-square overflow-hidden rounded-xl object-cover sm:w-full"
